@@ -4,24 +4,23 @@ A Fish shell plugin for browsing [cheat.sh](https://cheat.sh) - a community-driv
 
 ## Features
 
-- 🚀 **Interactive browsing** with fzf preview
+- 🚀 **Interactive browsing** with `fzf` preview
 - ⚡ **Fast autocompletions** with smart caching (24h)
 - 🔍 **2400+ topics** including programming languages, CLI tools, and RFCs
-- 📦 **Lightweight** - just Fish functions, no external dependencies except curl
-- 🎨 **Clean output** - plain text mode for better terminal display
+- 📦 **Lightweight** - just Fish functions, no external dependencies except `curl` (and `fzf` if you need interactive mode)
 
 ## Installation
 
 ### Using [Fisher](https://github.com/jorgebucaran/fisher)
 
 ```fish
-fisher install nard/cheat-fish
+fisher install znarfm/cheat.fish
 ```
 
 ### Using [Oh My Fish](https://github.com/oh-my-fish/oh-my-fish)
 
 ```fish
-omf install cheat-fish
+omf install cheat.fish
 ```
 
 ### Manual Installation
@@ -29,7 +28,7 @@ omf install cheat-fish
 Clone this repository and add to your Fish config:
 
 ```fish
-git clone https://github.com/nard/cheat-fish ~/.config/fish/cheat-fish
+git clone https://github.com/znarfm/cheat.fish ~/.config/fish/cheat-fish
 ln -s ~/.config/fish/cheat-fish/functions/cheat.fish ~/.config/fish/functions/
 ln -s ~/.config/fish/cheat-fish/completions/cheat.fish ~/.config/fish/completions/
 ln -s ~/.config/fish/cheat-fish/conf.d/cheat.fish ~/.config/fish/conf.d/
@@ -70,14 +69,6 @@ Ask specific questions:
 cheat python list
 cheat git rebase
 cheat docker compose
-```
-
-### RFC Documents
-
-View RFC specifications:
-
-```fish
-cheat rfc/5209
 ```
 
 ## Autocompletion
@@ -136,16 +127,7 @@ All curl requests have a 5-10 second timeout to prevent hanging. You can modify 
 
 Contributions are welcome! Please feel free to submit issues or pull requests.
 
-## License
-
-MIT License - see [LICENSE](LICENSE) file for details.
-
 ## Credits
 
 - [cheat.sh](https://cheat.sh) - The awesome cheat sheet service by Igor Chubin
 - Inspired by the cheat.sh community and Fish shell's excellent completion system
-
-## Related Projects
-
-- [cheat.sh](https://github.com/chubin/cheat.sh) - The original cheat sheet service
-- [cht.sh](https://github.com/chubin/cheat.sh) - Command-line client for cheat.sh
